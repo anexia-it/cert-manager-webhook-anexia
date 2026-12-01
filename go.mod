@@ -6,7 +6,7 @@ require (
 	github.com/cert-manager/cert-manager v1.21.3
 	github.com/onsi/ginkgo/v2 v2.33.1
 	github.com/onsi/gomega v1.44.0
-	go.anx.io/go-anxcloud v0.14.5
+	go.anx.io/go-anxcloud v0.14.6
 	go.uber.org/mock v0.6.0
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.2
