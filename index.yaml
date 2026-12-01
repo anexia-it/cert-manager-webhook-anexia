@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   cert-manager-webhook-anexia:
   - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-01T13:43:41.34479045Z"
+    description: A Helm chart to deploy the Anexia CloudDNS cert-manager ACME solver
+      webhook
+    digest: 992b9c1e578a63658cad80f3cfe9fe3b0776ee00f09bfa23fd42da1fa8c1a9bf
+    name: cert-manager-webhook-anexia
+    type: application
+    urls:
+    - https://github.com/anexia-it/cert-manager-webhook-anexia/releases/download/cert-manager-webhook-anexia-1.2.2/cert-manager-webhook-anexia-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-11-02T14:21:40.612142616Z"
     description: A Helm chart to deploy the Anexia CloudDNS cert-manager ACME solver
@@ -163,4 +174,4 @@ entries:
     urls:
     - https://github.com/anexia-it/cert-manager-webhook-anexia/releases/download/cert-manager-webhook-anexia-0.1.0/cert-manager-webhook-anexia-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-02T15:25:19.897751721+01:00"
+generated: "2026-12-01T13:43:41.344963136Z"
