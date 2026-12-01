@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 # Webhook application & image
 
+## [webhook 1.2.2]
+
+### Changed
+* Go modules updated
+
 ## [webhook 1.2.1]
 
 ### Changed
@@ -90,6 +95,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Helm chart to deploy the Anexia cert-manager ACME webhook
 * Role and RoleBinding to read Secrets which are needed to access the Anexia CloudDNS API
 
+[webhook 1.2.2]: https://github.com/anexia-it/cert-manager-webhook-anexia/releases/tag/v1.2.2
 [webhook 1.1.0]: https://github.com/anexia-it/cert-manager-webhook-anexia/releases/tag/v1.1.0
 [webhook 1.0.0]: https://github.com/anexia-it/cert-manager-webhook-anexia/releases/tag/v1.0.0
 [webhook 0.1.5]: https://github.com/anexia-it/cert-manager-webhook-anexia/releases/tag/v0.1.5
